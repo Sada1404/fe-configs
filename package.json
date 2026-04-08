@@ -1,0 +1,25 @@
+{
+  "name": "fe-configs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:v2stechsolutions/fe-configs.git",
+  "author": "Aaditya Ghag <aaditya.v2stech@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "eslint": "^8.34.0",
+    "eslint-config-prettier": "^8.6.0",
+    "eslint-config-react-app": "^7.0.1",
+    "eslint-import-resolver-alias": "^1.1.2",
+    "eslint-plugin-import": "^2.27.5",
+    "eslint-plugin-prettier": "^4.2.1",
+    "eslint-plugin-react": "^7.32.2",
+    "prettier": "^2.8.4",
+    "prettier-eslint-cli": "^7.1.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^17.6.6",
+    "@commitlint/config-conventional": "^17.6.6",
+    "husky": "^8.0.0",
+    "lint-staged": "^13.2.3"
+  }
+}
